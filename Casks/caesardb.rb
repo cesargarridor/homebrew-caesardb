@@ -1,6 +1,6 @@
 cask "caesardb" do
-  version "0.12.16"
-  sha256 "48ca48bbab5dcb6abbb5f580992346bb246a00c535fc038fff35d813045b01cf"
+  version "1.0.0"
+  sha256 "b455223326c22d1a9214d0570553906c8abc58641e6f9d1fa71c71d219e100d7"
 
   url "https://github.com/cesargarridor/caesardb/releases/download/v#{version}/CaesarDB_#{version}_universal.dmg"
   name "CaesarDB"
